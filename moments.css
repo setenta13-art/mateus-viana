@@ -124,6 +124,16 @@ main, footer { position: relative; z-index: 1; }
   height: auto;
 }
 
+.proof-shot--recent figcaption {
+  padding: 0.65rem 0.75rem;
+  background: var(--acid);
+  color: var(--ink);
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
 .proof-comments {
   display: grid;
   gap: 1rem;
